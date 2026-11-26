@@ -82,7 +82,7 @@
 - Radar için diferansiyel gizlilik; operatör bildirimleri için SMS/e-posta
 - Belediye çağrı merkezi ve BTK/USOM ihbar entegrasyonu
 **Kapanış cümlesi:** “Geleceğin şehirlerini yalnızca teknoloji değil, güvenli teknoloji inşa edecek. KalkanKent: Şehrin görünmez kalkanı. Teşekkürler!”
-**Ekran:** QR kod → https://asciyusufkerem721-bot.github.io/KalkanKent/ *(QR’ı Pages yayına alındıktan sonra oluşturup adresin açıldığını kontrol edin)*
+**Ekran:** QR kod (`assets/brand/qr-site.png`) → https://asciyusufkerem721-bot.github.io/KalkanKent/
 
 ---
 
