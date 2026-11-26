@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://asciyusufkerem721-bot.github.io/kalkankent/"><b>🌐 Tanıtım sitesi</b></a> ·
-  <a href="https://asciyusufkerem721-bot.github.io/kalkankent/app/"><b>🚀 Canlı demo</b></a> ·
+  <a href="https://asciyusufkerem721-bot.github.io/KalkanKent/"><b>🌐 Tanıtım sitesi</b></a> ·
+  <a href="https://asciyusufkerem721-bot.github.io/KalkanKent/app/"><b>🚀 Canlı demo</b></a> ·
   <a href="SECURITY.md">🛡️ Güvenlik</a> ·
   <a href="TESTS.md">✅ Testler</a> ·
   <a href="PROMPTS.md">🤖 Yapay zekâ kayıtları</a>
@@ -140,14 +140,14 @@ Tüm görüntüler `tools/screenshots.py` ile uygulamanın başsız Chromium’d
 KalkanKent **derleme adımı ve bağımlılık gerektirmez**; saf HTML/CSS/JavaScript’tir.
 
 ### Seçenek A — Canlı demo
-`https://asciyusufkerem721-bot.github.io/kalkankent/app/` adresini açın.
+`https://asciyusufkerem721-bot.github.io/KalkanKent/app/` adresini açın.
 
 ### Seçenek B — Doğrudan dosyadan (sunucusuz)
 `app/index.html` dosyasına çift tıklayın. (Service Worker önbelleği `file://` modunda devre dışıdır; diğer her şey çalışır — E35 testi.)
 
 ### Seçenek C — Yerel sunucu (önerilen)
 ```bash
-git clone https://github.com/asciyusufkerem721-bot/kalkankent.git
+git clone https://github.com/asciyusufkerem721-bot/KalkanKent.git
 cd kalkankent
 python3 -m http.server 8765        # veya: npx serve .
 # Tanıtım sitesi: http://localhost:8765/
@@ -166,7 +166,7 @@ Bu parolalar yarışma demosu için bilerek açıklanmıştır; kodda yalnızca 
 ### GitHub Pages’te yayınlama
 1. Depoyu `kalkankent` adıyla GitHub’a gönderin (`git remote add origin … && git push -u origin main`).
 2. **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)`**.
-3. Birkaç dakika sonra: tanıtım sitesi `https://asciyusufkerem721-bot.github.io/kalkankent/`, canlı demo `…/kalkankent/app/`.
+3. Birkaç dakika sonra: tanıtım sitesi `https://asciyusufkerem721-bot.github.io/KalkanKent/`, canlı demo `…/KalkanKent/app/`.
 
 ## 🎬 Demo senaryosu (5 dakika)
 

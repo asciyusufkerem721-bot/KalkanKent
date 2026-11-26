@@ -97,7 +97,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org
 {badge_svg}
 
 <line x1="160" y1="3420" x2="{W - 160}" y2="3420" stroke="#1F3556" stroke-width="3"/>
-<text x="160" y="3478" class="t" font-size="36" fill="#9DB0CC">Takım Kalkan · Canlı demo: asciyusufkerem721-bot.github.io/kalkankent</text>
+<text x="160" y="3478" class="t" font-size="36" fill="#9DB0CC">Takım Kalkan · Canlı demo: asciyusufkerem721-bot.github.io/KalkanKent</text>
 <text x="{W - 160}" y="3478" text-anchor="end" class="t" font-size="32" fill="#6B809F">Tüm veriler kurgusaldır.</text>
 </svg>
 '''
