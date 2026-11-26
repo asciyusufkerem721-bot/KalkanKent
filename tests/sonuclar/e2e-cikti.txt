@@ -1,0 +1,40 @@
+✔ E01 Uygulama hatasız yükleniyor (http/localhost) — Uygulama http://127.0.0.1 üzerinden açıldı, konsol hatası yok
+✔ E02 CSP satır içi betiği engelliyor — Uygulamada: <script> metni → TypeError, onerror → TypeError (Trusted Types); tanıtım sitesinde öğeler eklendi ama CSP çalıştırmadı
+✔ E03 Trusted Types innerHTML yazımını engelliyor — innerHTML ataması TypeError ile engellendi (Trusted Types)
+✔ E04 Sahte e-Devlet SMS’i “Kritik risk” olarak açıklamalı raporlanıyor — Sonuç: Kritik risk, 7 açıklamalı bulgu
+✔ E05 Resmî alan adlı gerçek duyuru düşük risk alıyor (yanlış alarm yok) — Gerçek belediye duyurusu: Düşük risk + “RESMÎ” rozeti
+✔ E06 Homoglif (benzer karakter) adres tespiti — Kiril “у” (U+0443) ve punycode karşılığı gösterildi
+✔ E07 Boş, çok kısa ve 2000 karakter üstü girdi reddediliyor — Boş → “Lütfen analiz edilecek bir metin girin.” | 2100 karakter → “Metin en fazla 2000 karakter olabilir (şu an 2100).” | 2 karakter → “Metin çok kısa; en az 4 karakter girin.”
+✔ E08 XSS yükleri analiz alanında çalışmıyor (çıktı kaçışlama) — 5 XSS yükü düz metin olarak gösterildi, hiçbiri çalışmadı
+✔ E09 Görünmez karakter hilesi tespit ediliyor — Sıfır genişlikli karakterler temizlendi ve raporlandı
+✔ E10 QR içeriği analizi (quishing) — javascript: QR → Kritik; şifresiz Wi-Fi QR → uyarı
+✔ E11 En uzun girdide performans — 2000 karakterlik metin ortalama 2.89 ms’de analiz edildi (20 tekrar)
+✔ E12 Yetkisiz sayfa erişimi ve zararlı rota engelleniyor — Bilinmeyen/zararlı rota → analiz sayfası; #/operasyon girişsiz → giriş ekranı
+✔ E13 Kullanıcı adı doğrulaması (enjeksiyon kalıbı) — SQL enjeksiyonu kalıbı istemci doğrulamasında reddedildi: “Kullanıcı adı 3–32 karakter; yalnızca küçük harf, rakam, nokta ve alt çizgi içerebilir.”
+✔ E14 Kaba kuvvet: 5 hatalı denemede kilitlenme — 1. hata: “Kullanıcı adı veya parola hatalı. Kalan deneme: 4.” · 5. hata: “Çok fazla hatalı deneme — giriş kilitlendi. 30 sn sonra tekrar deneyin.” · kilitliyken doğru parola bile reddedildi (“Çok fazla hatalı deneme. 30 sn sonra tekrar deneyin.”) · kilit sayfa yenilemede korundu
+✔ E15 Kullanıcı adı tahmini engelleniyor (genel hata mesajı) — Bilinmeyen kullanıcı ve yanlış parola için aynı mesaj: “Kullanıcı adı veya parola hatalı.” (E14 içinde doğrulandı)
+✔ E16 Rol tabanlı yetki: operatör kısıtlı — Operatör girişi 0.2 sn (PBKDF2 600.000 tur). Komut, uyarı yayını ve geri alma düğmeleri kapalı; konsoldan doğrudan çağrılar da reddedildi; oturumda parola yok
+✔ E17 Çıkış yapma — Çıkış sonrası oturum silindi, korunan sayfalar tekrar kilitlendi
+✔ E18 Oturum zaman aşımı (5 dk hareketsizlik) — 4. dakikada oturum açık; 5 dk hareketsizlik sonrası otomatik çıkış ve uyarı
+✔ E19 Saldırı yokken yanlış alarm üretilmiyor — 10 cihaz 10 saniye boyunca izlendi: 0 yanlış alarm
+✔ E20 Sensör sahteciliği → tespit, izolasyon, dijital ikiz — OLY-0001: tespit 46 ms; SU-01 izole; sahte değer yerine dijital ikiz tahmini 4.20 bar
+✔ E21 Yetkisiz (sahte imzalı) komut reddediliyor — OLY-0002: sahte HMAC imzası reddedildi (1 ms); kavşak sarı flaşöre alındı, 60 sn komut kilidi
+✔ E22 Meşru imzalı komut kabul ediliyor — Yönetici imzalı BAKIM_MODU komutu HMAC doğrulamasından geçti ve uygulandı
+✔ E23 Tekrar (replay) saldırısı reddediliyor — OLY-0003: yakalanmış geçerli komutun tekrarı reddedildi — Nonce daha önce kullanılmış (tekrar saldırısı) · Komut: BAKIM_MODU
+✔ E24 DDoS benzeri istek seli: hız sınırlama ve tek olay — OLY-0004: tespit 546 ms; 3158 sahte mesaj hız sınırlayıcıda düşürüldü; tek olay kaydı; sel bitince ağ geçidi normale döndü
+✔ E25 Yavaş kayma (veri zehirleme) CUSUM ile yakalanıyor — OLY-0005: yavaş kayma 11.9 sn’de CUSUM ile yakalandı (Yavaş kayma (CUSUM 10.7 > 10))
+✔ E26 Yönetici izole cihazı geri alıyor — Yönetici SU-01’i geri aldı; cihaz yeniden kalibre edilip çevrimiçi oldu
+✔ E27 Olay kayıtlarını CSV/JSON dışa aktarma — 5 olay CSV (1395 karakter) ve JSON olarak indirildi
+✔ E28 Hash zincirli denetim kaydı kurcalamayı tespit ediyor — Önce: “✓ Zincir sağlam — 16 kaydın tamamı doğrulandı” → kurcalama sonrası: “✗ KURCALAMA TESPİT EDİLDİ — kayıt #8: Kayıt içeriği değiştirilmiş (özet tutmuyor)”
+✔ E29 Yerel depolama AES-GCM ile şifreli ve bütünlüğü korunuyor — Denetim ve olay kayıtları yalnızca {v, iv, ct} olarak saklanıyor; bozulmuş şifreli veri AES-GCM tarafından reddedildi
+✔ E30 Belediye uyarısı yayını (doğrulama + sekmeler arası) — Kısa metin reddedildi; yayınlanan uyarı diğer sekmede anında göründü, içindeki HTML etiketi düz metin kaldı
+✔ E31 Çevrimdışı mod ve bildirim kuyruğu — Bağlantı kesildi → bant göründü, analiz çalıştı, bildirim kuyruğa alındı; bağlantı gelince kuyruk iletildi
+✔ E32 Çevrimdışı yeniden yükleme (PWA önbelleği) — İnternet tamamen kesikken sayfa yenilendi; uygulama Service Worker önbelleğinden açıldı
+✔ E33 Dijital hijyen skoru (eksik yanıt kontrolü dahil) — Eksik yanıt → “Lütfen tüm soruları yanıtlayın (10 soru kaldı).”; tüm en iyi yanıtlar → 100 puan; orta yanıtlarla puan ve öneriler değişti
+✔ E34 Farkındalık testi baştan sona — Farkındalık testi tamamlandı: 8 / 8 doğru
+✔ E35 Sunucusuz çalışma (file://) — Uygulama sunucusuz, doğrudan dosyadan (file://) açıldı; analiz ve giriş çalıştı; konsol hatası yok
+✔ E36 Mobil uyumluluk (390×844) — 390 px genişlikte yatay taşma yok (#/analiz:390px, #/hijyen:390px, #/test:390px, #/guvenlik:390px, #/operasyon:390px); alt menü ve çekmece menü çalışıyor
+✔ E37 Tanıtım sitesi bağlantı ve görsel kontrolü — Tanıtım sitesi: 11 görselin tamamı yüklendi, 404 yok, mobilde taşma yok
+✔ E38 konsol hataları: yok
+
+Toplam 38 · Geçen 38 · Kalan 0

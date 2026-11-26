@@ -1,0 +1,32 @@
+✔ U01 Sahte e-Devlet iadesi SMS’i kritik risk alır (11.553675ms)
+✔ U02 Gerçek belediye duyurusu (resmî alan adı) düşük risk alır (3.156956ms)
+✔ U03 Kiril “у” içeren homoglif adres yakalanır ve punycode gösterilir (4.005448ms)
+✔ U04 Yazım taklidi (z1raatbank) benzer alan adı olarak işaretlenir (0.493139ms)
+✔ U05 Kısaltılmış bağlantı, IP adresi ve “@” hilesi tespit edilir (0.507646ms)
+✔ U06 Resmî alan adının alt alan adları resmî sayılır (1.175163ms)
+✔ U07 QR: javascript: şeması kritik, şifresiz Wi-Fi uyarı verir (2.695131ms)
+✔ U08 E-posta: gönderen ve yanıt adresi farklı alan adındaysa işaretlenir (0.849474ms)
+✔ U09 Boş, çok kısa ve 2000 karakteri aşan girdiler reddedilir (11.473008ms)
+✔ U10 Görünmez (sıfır genişlikli) karakterler temizlenir ve raporlanır (0.434727ms)
+✔ U11 XSS yükü analiz edilir ama metin olduğu gibi döner (yorumlanmaz) (0.32363ms)
+✔ U12 Türkçe normalizasyon uzunluğu korur (vurgulama indeksleri için) (0.134046ms)
+✔ U13 En fazla 20 bağlantı incelenir (DoS önlemi) (0.210225ms)
+✔ U14 2000 karakterlik metnin analizi 50 ms altında (4.72219ms)
+✔ U15 Dedektör: 30 simüle saatte normal gürültüde hiç yanlış alarm yok (39.409294ms)
+✔ U16 Dedektör: ani düşüş (sahte veri) z-skoru ve değişim hızıyla yakalanır (0.323813ms)
+✔ U17 Dedektör: fiziksel aralık dışı ve NaN değer reddedilir (0.122277ms)
+✔ U18 Dedektör: yavaş kaymayı z-skoru kaçırır, CUSUM yakalar (0.254684ms)
+✔ U19 Dedektör: anomali değerleri referans pencereye eklenmez (zehirleme önlemi) (0.12644ms)
+✔ U20 Hız sınırlayıcı: pencere içinde sınır aşılınca reddeder, pencere geçince sıfırlanır (0.163989ms)
+✔ U21 CSV enjeksiyonu: = + - @ ile başlayan hücreler etkisizleştirilir (0.258034ms)
+✔ U22 Kullanıcı adı beyaz listesi SQL/komut enjeksiyonu kalıplarını reddeder (0.119118ms)
+✔ U23 Radar zamanı saate yuvarlanır (veri minimizasyonu) (0.752598ms)
+✔ U24 cleanText kontrol karakterlerini temizler ve uzunluğu sınırlar (0.158125ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 147.61103

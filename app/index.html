@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- İçerik Güvenliği Politikası: yalnızca kendi dosyalarımız; satır içi betik yok, dış bağlantı yok,
+       Trusted Types ile innerHTML gibi tehlikeli DOM yazımları tarayıcı tarafından engellenir. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types kalkankent-sw">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#07111F">
+  <meta name="description" content="KalkanKent — Şehrin görünmez kalkanı. Vatandaşı dolandırıcılıktan, şehrin IoT altyapısını siber saldırılardan koruyan akıllı şehir platformu.">
+  <title>KalkanKent · Şehrin görünmez kalkanı</title>
+  <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="sr-only" href="#view">İçeriğe geç</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Ana menü">
+      <a class="brand" href="#/analiz">
+        <img src="../assets/brand/icon.svg" alt="">
+        <span><b>KalkanKent</b><small>ŞEHRİN GÖRÜNMEZ KALKANI</small></span>
+      </a>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-foot">
+        <div>Yenikent Belediyesi · <b>kurgusal</b> pilot</div>
+        <div>Tüm veriler kurgusal test verisidir.</div>
+        <div><a href="../index.html">← Tanıtım sitesi</a></div>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+    <div class="main">
+      <div class="banner banner-offline" id="offlineBanner" role="status"></div>
+      <div class="banner banner-alert" id="cityAlert" role="alert"></div>
+      <header class="topbar">
+        <button class="btn btn-sm btn-ghost menu-btn" id="menuBtn" aria-label="Menüyü aç" aria-controls="sidebar" aria-expanded="false"></button>
+        <div>
+          <h1 id="pageTitle">KalkanKent</h1>
+          <div class="sub" id="pageSub"></div>
+        </div>
+        <div class="spacer"></div>
+        <div class="row" id="topRight"></div>
+      </header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+  <nav class="bottomnav" id="bottomnav" aria-label="Hızlı menü"></nav>
+  <div id="toasts" aria-live="polite"></div>
+  <noscript><p class="banner show">KalkanKent'in çalışması için JavaScript gereklidir.</p></noscript>
+
+  <script src="js/safe.js"></script>
+  <script src="js/analyzer.js"></script>
+  <script src="js/detector.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/citizen.js"></script>
+  <script src="js/ops.js"></script>
+  <script src="js/security.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

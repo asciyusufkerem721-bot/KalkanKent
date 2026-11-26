@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+# Node
+node_modules/
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+# Gizli bilgiler asla depoya girmez
+.env
+*.pem
+*.key
+# Test çıktıları (indirilen geçici dosyalar)
+tests/tmp/

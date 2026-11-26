@@ -1,0 +1,313 @@
+{
+  "calistirma_zamani": "2026-11-26T17:09:45+03:00",
+  "tarayici": "Chromium (Playwright, başsız)",
+  "toplam": 38,
+  "gecen": 38,
+  "kalan": 0,
+  "sonuclar": [
+    {
+      "id": "E01",
+      "kategori": "Normal kullanım",
+      "test": "Uygulama hatasız yükleniyor (http/localhost)",
+      "sonuc": "GEÇTİ",
+      "not": "Uygulama http://127.0.0.1 üzerinden açıldı, konsol hatası yok",
+      "sure_sn": 1.86
+    },
+    {
+      "id": "E02",
+      "kategori": "Güvenlik kontrolü",
+      "test": "CSP satır içi betiği engelliyor",
+      "sonuc": "GEÇTİ",
+      "not": "Uygulamada: <script> metni → TypeError, onerror → TypeError (Trusted Types); tanıtım sitesinde öğeler eklendi ama CSP çalıştırmadı",
+      "sure_sn": 0.9
+    },
+    {
+      "id": "E03",
+      "kategori": "Güvenlik kontrolü",
+      "test": "Trusted Types innerHTML yazımını engelliyor",
+      "sonuc": "GEÇTİ",
+      "not": "innerHTML ataması TypeError ile engellendi (Trusted Types)",
+      "sure_sn": 0.0
+    },
+    {
+      "id": "E04",
+      "kategori": "Normal kullanım",
+      "test": "Sahte e-Devlet SMS’i “Kritik risk” olarak açıklamalı raporlanıyor",
+      "sonuc": "GEÇTİ",
+      "not": "Sonuç: Kritik risk, 7 açıklamalı bulgu",
+      "sure_sn": 0.07
+    },
+    {
+      "id": "E05",
+      "kategori": "Normal kullanım",
+      "test": "Resmî alan adlı gerçek duyuru düşük risk alıyor (yanlış alarm yok)",
+      "sonuc": "GEÇTİ",
+      "not": "Gerçek belediye duyurusu: Düşük risk + “RESMÎ” rozeti",
+      "sure_sn": 1.21
+    },
+    {
+      "id": "E06",
+      "kategori": "Kurgusal tehdit",
+      "test": "Homoglif (benzer karakter) adres tespiti",
+      "sonuc": "GEÇTİ",
+      "not": "Kiril “у” (U+0443) ve punycode karşılığı gösterildi",
+      "sure_sn": 0.38
+    },
+    {
+      "id": "E07",
+      "kategori": "Hatalı veri",
+      "test": "Boş, çok kısa ve 2000 karakter üstü girdi reddediliyor",
+      "sonuc": "GEÇTİ",
+      "not": "Boş → “Lütfen analiz edilecek bir metin girin.” | 2100 karakter → “Metin en fazla 2000 karakter olabilir (şu an 2100).” | 2 karakter → “Metin çok kısa; en az 4 karakter girin.”",
+      "sure_sn": 0.26
+    },
+    {
+      "id": "E08",
+      "kategori": "Güvenlik kontrolü",
+      "test": "XSS yükleri analiz alanında çalışmıyor (çıktı kaçışlama)",
+      "sonuc": "GEÇTİ",
+      "not": "5 XSS yükü düz metin olarak gösterildi, hiçbiri çalışmadı",
+      "sure_sn": 1.65
+    },
+    {
+      "id": "E09",
+      "kategori": "Veri doğrulama",
+      "test": "Görünmez karakter hilesi tespit ediliyor",
+      "sonuc": "GEÇTİ",
+      "not": "Sıfır genişlikli karakterler temizlendi ve raporlandı",
+      "sure_sn": 1.22
+    },
+    {
+      "id": "E10",
+      "kategori": "Kurgusal tehdit",
+      "test": "QR içeriği analizi (quishing)",
+      "sonuc": "GEÇTİ",
+      "not": "javascript: QR → Kritik; şifresiz Wi-Fi QR → uyarı",
+      "sure_sn": 0.73
+    },
+    {
+      "id": "E11",
+      "kategori": "Beklenmeyen durum",
+      "test": "En uzun girdide performans",
+      "sonuc": "GEÇTİ",
+      "not": "2000 karakterlik metin ortalama 2.89 ms’de analiz edildi (20 tekrar)",
+      "sure_sn": 0.06
+    },
+    {
+      "id": "E12",
+      "kategori": "Güvenlik kontrolü",
+      "test": "Yetkisiz sayfa erişimi ve zararlı rota engelleniyor",
+      "sonuc": "GEÇTİ",
+      "not": "Bilinmeyen/zararlı rota → analiz sayfası; #/operasyon girişsiz → giriş ekranı",
+      "sure_sn": 0.62
+    },
+    {
+      "id": "E13",
+      "kategori": "Hatalı veri",
+      "test": "Kullanıcı adı doğrulaması (enjeksiyon kalıbı)",
+      "sonuc": "GEÇTİ",
+      "not": "SQL enjeksiyonu kalıbı istemci doğrulamasında reddedildi: “Kullanıcı adı 3–32 karakter; yalnızca küçük harf, rakam, nokta ve alt çizgi içerebilir.”",
+      "sure_sn": 0.55
+    },
+    {
+      "id": "E14",
+      "kategori": "Güvenlik kontrolü",
+      "test": "Kaba kuvvet: 5 hatalı denemede kilitlenme",
+      "sonuc": "GEÇTİ",
+      "not": "1. hata: “Kullanıcı adı veya parola hatalı. Kalan deneme: 4.” · 5. hata: “Çok fazla hatalı deneme — giriş kilitlendi. 30 sn sonra tekrar deneyin.” · kilitliyken doğru parola bile reddedildi (“Çok fazla hatalı deneme. 30 sn sonra tekrar deneyin.”) · kilit sayfa yenilemede korundu",
+      "sure_sn": 1.14
+    },
+    {
+      "id": "E15",
+      "kategori": "Güvenlik kontrolü",
+      "test": "Kullanıcı adı tahmini engelleniyor (genel hata mesajı)",
+      "sonuc": "GEÇTİ",
+      "not": "Bilinmeyen kullanıcı ve yanlış parola için aynı mesaj: “Kullanıcı adı veya parola hatalı.” (E14 içinde doğrulandı)",
+      "sure_sn": 0.0
+    },
+    {
+      "id": "E16",
+      "kategori": "Güvenlik kontrolü",
+      "test": "Rol tabanlı yetki: operatör kısıtlı",
+      "sonuc": "GEÇTİ",
+      "not": "Operatör girişi 0.2 sn (PBKDF2 600.000 tur). Komut, uyarı yayını ve geri alma düğmeleri kapalı; konsoldan doğrudan çağrılar da reddedildi; oturumda parola yok",
+      "sure_sn": 2.6
+    },
+    {
+      "id": "E17",
+      "kategori": "Normal kullanım",
+      "test": "Çıkış yapma",
+      "sonuc": "GEÇTİ",
+      "not": "Çıkış sonrası oturum silindi, korunan sayfalar tekrar kilitlendi",
+      "sure_sn": 0.64
+    },
+    {
+      "id": "E18",
+      "kategori": "Güvenlik kontrolü",
+      "test": "Oturum zaman aşımı (5 dk hareketsizlik)",
+      "sonuc": "GEÇTİ",
+      "not": "4. dakikada oturum açık; 5 dk hareketsizlik sonrası otomatik çıkış ve uyarı",
+      "sure_sn": 1.19
+    },
+    {
+      "id": "E19",
+      "kategori": "Normal kullanım",
+      "test": "Saldırı yokken yanlış alarm üretilmiyor",
+      "sonuc": "GEÇTİ",
+      "not": "10 cihaz 10 saniye boyunca izlendi: 0 yanlış alarm",
+      "sure_sn": 8.01
+    },
+    {
+      "id": "E20",
+      "kategori": "Kurgusal tehdit",
+      "test": "Sensör sahteciliği → tespit, izolasyon, dijital ikiz",
+      "sonuc": "GEÇTİ",
+      "not": "OLY-0001: tespit 46 ms; SU-01 izole; sahte değer yerine dijital ikiz tahmini 4.20 bar",
+      "sure_sn": 2.97
+    },
+    {
+      "id": "E21",
+      "kategori": "Kurgusal tehdit",
+      "test": "Yetkisiz (sahte imzalı) komut reddediliyor",
+      "sonuc": "GEÇTİ",
+      "not": "OLY-0002: sahte HMAC imzası reddedildi (1 ms); kavşak sarı flaşöre alındı, 60 sn komut kilidi",
+      "sure_sn": 0.07
+    },
+    {
+      "id": "E22",
+      "kategori": "Normal kullanım",
+      "test": "Meşru imzalı komut kabul ediliyor",
+      "sonuc": "GEÇTİ",
+      "not": "Yönetici imzalı BAKIM_MODU komutu HMAC doğrulamasından geçti ve uygulandı",
+      "sure_sn": 0.41
+    },
+    {
+      "id": "E23",
+      "kategori": "Kurgusal tehdit",
+      "test": "Tekrar (replay) saldırısı reddediliyor",
+      "sonuc": "GEÇTİ",
+      "not": "OLY-0003: yakalanmış geçerli komutun tekrarı reddedildi — Nonce daha önce kullanılmış (tekrar saldırısı) · Komut: BAKIM_MODU",
+      "sure_sn": 0.06
+    },
+    {
+      "id": "E24",
+      "kategori": "Kurgusal tehdit",
+      "test": "DDoS benzeri istek seli: hız sınırlama ve tek olay",
+      "sonuc": "GEÇTİ",
+      "not": "OLY-0004: tespit 546 ms; 3158 sahte mesaj hız sınırlayıcıda düşürüldü; tek olay kaydı; sel bitince ağ geçidi normale döndü",
+      "sure_sn": 11.69
+    },
+    {
+      "id": "E25",
+      "kategori": "Kurgusal tehdit",
+      "test": "Yavaş kayma (veri zehirleme) CUSUM ile yakalanıyor",
+      "sonuc": "GEÇTİ",
+      "not": "OLY-0005: yavaş kayma 11.9 sn’de CUSUM ile yakalandı (Yavaş kayma (CUSUM 10.7 > 10))",
+      "sure_sn": 12.01
+    },
+    {
+      "id": "E26",
+      "kategori": "Normal kullanım",
+      "test": "Yönetici izole cihazı geri alıyor",
+      "sonuc": "GEÇTİ",
+      "not": "Yönetici SU-01’i geri aldı; cihaz yeniden kalibre edilip çevrimiçi oldu",
+      "sure_sn": 0.69
+    },
+    {
+      "id": "E27",
+      "kategori": "Normal kullanım",
+      "test": "Olay kayıtlarını CSV/JSON dışa aktarma",
+      "sonuc": "GEÇTİ",
+      "not": "5 olay CSV (1395 karakter) ve JSON olarak indirildi",
+      "sure_sn": 0.09
+    },
+    {
+      "id": "E28",
+      "kategori": "Güvenlik kontrolü",
+      "test": "Hash zincirli denetim kaydı kurcalamayı tespit ediyor",
+      "sonuc": "GEÇTİ",
+      "not": "Önce: “✓ Zincir sağlam — 16 kaydın tamamı doğrulandı” → kurcalama sonrası: “✗ KURCALAMA TESPİT EDİLDİ — kayıt #8: Kayıt içeriği değiştirilmiş (özet tutmuyor)”",
+      "sure_sn": 2.16
+    },
+    {
+      "id": "E29",
+      "kategori": "Veri doğrulama",
+      "test": "Yerel depolama AES-GCM ile şifreli ve bütünlüğü korunuyor",
+      "sonuc": "GEÇTİ",
+      "not": "Denetim ve olay kayıtları yalnızca {v, iv, ct} olarak saklanıyor; bozulmuş şifreli veri AES-GCM tarafından reddedildi",
+      "sure_sn": 0.01
+    },
+    {
+      "id": "E30",
+      "kategori": "Normal kullanım",
+      "test": "Belediye uyarısı yayını (doğrulama + sekmeler arası)",
+      "sonuc": "GEÇTİ",
+      "not": "Kısa metin reddedildi; yayınlanan uyarı diğer sekmede anında göründü, içindeki HTML etiketi düz metin kaldı",
+      "sure_sn": 1.24
+    },
+    {
+      "id": "E31",
+      "kategori": "İnternet kesintisi",
+      "test": "Çevrimdışı mod ve bildirim kuyruğu",
+      "sonuc": "GEÇTİ",
+      "not": "Bağlantı kesildi → bant göründü, analiz çalıştı, bildirim kuyruğa alındı; bağlantı gelince kuyruk iletildi",
+      "sure_sn": 4.53
+    },
+    {
+      "id": "E32",
+      "kategori": "İnternet kesintisi",
+      "test": "Çevrimdışı yeniden yükleme (PWA önbelleği)",
+      "sonuc": "GEÇTİ",
+      "not": "İnternet tamamen kesikken sayfa yenilendi; uygulama Service Worker önbelleğinden açıldı",
+      "sure_sn": 0.14
+    },
+    {
+      "id": "E33",
+      "kategori": "Normal kullanım",
+      "test": "Dijital hijyen skoru (eksik yanıt kontrolü dahil)",
+      "sonuc": "GEÇTİ",
+      "not": "Eksik yanıt → “Lütfen tüm soruları yanıtlayın (10 soru kaldı).”; tüm en iyi yanıtlar → 100 puan; orta yanıtlarla puan ve öneriler değişti",
+      "sure_sn": 1.72
+    },
+    {
+      "id": "E34",
+      "kategori": "Normal kullanım",
+      "test": "Farkındalık testi baştan sona",
+      "sonuc": "GEÇTİ",
+      "not": "Farkındalık testi tamamlandı: 8 / 8 doğru",
+      "sure_sn": 0.77
+    },
+    {
+      "id": "E35",
+      "kategori": "Beklenmeyen durum",
+      "test": "Sunucusuz çalışma (file://)",
+      "sonuc": "GEÇTİ",
+      "not": "Uygulama sunucusuz, doğrudan dosyadan (file://) açıldı; analiz ve giriş çalıştı; konsol hatası yok",
+      "sure_sn": 0.31
+    },
+    {
+      "id": "E36",
+      "kategori": "Normal kullanım",
+      "test": "Mobil uyumluluk (390×844)",
+      "sonuc": "GEÇTİ",
+      "not": "390 px genişlikte yatay taşma yok (#/analiz:390px, #/hijyen:390px, #/test:390px, #/guvenlik:390px, #/operasyon:390px); alt menü ve çekmece menü çalışıyor",
+      "sure_sn": 2.31
+    },
+    {
+      "id": "E37",
+      "kategori": "Normal kullanım",
+      "test": "Tanıtım sitesi bağlantı ve görsel kontrolü",
+      "sonuc": "GEÇTİ",
+      "not": "Tanıtım sitesi: 11 görselin tamamı yüklendi, 404 yok, mobilde taşma yok",
+      "sure_sn": 4.57
+    },
+    {
+      "id": "E38",
+      "kategori": "Sistem hataları",
+      "test": "Simülasyon ve mobil oturumlarında konsol hatası yok",
+      "sonuc": "GEÇTİ",
+      "not": "Konsol hatası yok",
+      "sure_sn": 0
+    }
+  ]
+}

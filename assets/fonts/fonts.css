@@ -1,0 +1,4 @@
+/* Yerel yazı tipleri (SIL Open Font License 1.1) — dış sunucuya istek yok */
+@font-face { font-family: 'Inter'; src: url('inter-tr.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Space Grotesk'; src: url('spacegrotesk-tr.woff2') format('woff2'); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('jetbrainsmono-tr.woff2') format('woff2'); font-weight: 100 800; font-display: swap; }
