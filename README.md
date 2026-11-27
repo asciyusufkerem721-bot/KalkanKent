@@ -304,6 +304,13 @@ Dürüst olmak gerekirse (yarışma kuralı 11–12):
 
 Yol haritası: sunucu tarafı kimlik doğrulama (e-Devlet kapısı, FIDO2), MQTT/TLS + cihaz sertifikaları + HSM, gizliliği koruyan makine öğrenmesi, erişilebilirlik ve çok dilli destek, BTK/banka/kargo firmalarıyla anonim tehdit paylaşımı. Ayrıntı: [SECURITY.md → Gelecek önlemler](SECURITY.md#9-gelecekte-alınması-gereken-önlemler).
 
+## Sunum
+
+Yarışma sunumu ve konuşma metni `sunum/` klasöründedir.
+
+- [Sunum (PDF)](sunum/KalkanKent_sunum.pdf)
+- [Konuşma metni (PDF)](sunum/KalkanKent_konusma_metni.pdf) · [Konuşma metni (Word)](sunum/KalkanKent_konusma_metni.docx)
+
 ## 📄 Lisans
 
 Kod [MIT Lisansı](LICENSE) ile yayınlanmıştır. Yazı tipleri SIL Open Font License 1.1 kapsamındadır (`assets/fonts/OFL-*.txt`).
